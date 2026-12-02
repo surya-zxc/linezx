@@ -12,6 +12,6 @@ setup(
             'tcr',
             'requests',
             'rsa',
-            'thrift==0.9.3'
+            'thrift==0.24.0'
         ],
 )
